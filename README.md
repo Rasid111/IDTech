@@ -1,1 +1,1 @@
-# IDTec
+# IDTech
